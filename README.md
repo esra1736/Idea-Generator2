@@ -34,6 +34,6 @@ This project turns that problem into something fun by giving intentionally drama
 Some generated ideas may:
 - be unrealistic
 - contradict themselves
-- emotionally damage the developer
+- emotionally damage the developer(it's just a joke)
 
 This is a feature, not a bug.
